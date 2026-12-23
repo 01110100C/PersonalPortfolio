@@ -1,6 +1,6 @@
 import Card from "./Card";
 import Skillsgrid from "./Skillsgrid";
-import PixelSprite from "./PixelSprite";
+import HobbyArt from "./HobbyArt";
 
 const HOBBIES = [
   { name: "Rock Climbing", sprite: "climbing", caption: "Problem solving, but vertical." },
@@ -49,7 +49,7 @@ function Home() {
             {HOBBIES.map((hobby) => (
               <div key={hobby.name} className="hobby">
                 <div className="hobby__screen">
-                  <PixelSprite sprite={hobby.sprite} size={64} title={hobby.name} />
+                  <HobbyArt name={hobby.sprite} title={hobby.name} />
                 </div>
                 <div className="hobby__name">{hobby.name}</div>
                 <div className="hobby__caption">{hobby.caption}</div>
